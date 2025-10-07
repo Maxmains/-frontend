@@ -115,13 +115,9 @@ iContact.addEventListener('submit', function (event) {
   `;
   }
 
-
-  // --- Очищаем предыдущий результат (если есть) ---
   iResult.innerHTML = '';
 
-  // --- Отображаем результат на странице ---
   iResult.innerHTML = processedResult;
 
-  // Опционально: можно очистить поля формы после обработки
   iContact.reset();
 });
