@@ -1,0 +1,142 @@
+@font-face {
+    font-family: 'Harmony';
+    src: url(./fonts/HarmonyOS_Sans.woff2) format('woff2');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Harmony';
+    src: url(./fonts/HarmonyOS_Sans_Bold.woff2) format('woff2');
+    font-weight: 700;
+}
+
+body{
+    background-color:#70804c;
+    width:100%;
+    padding: 0;
+    margin: 0;
+}
+
+main{
+    margin:auto;
+    width: 600px;
+    text-align: center;
+    background-color: #E6DED3;
+    color:#424123;
+    font-family: 'Harmony';
+    font-size: 22px;
+}
+
+header{
+    margin: auto;
+    width: 600px;
+    text-align: center;
+    background-color: #E6DED3;
+    padding:10px;
+    box-sizing: border-box;
+    font-family: 'Harmony';
+}
+
+h1{
+    color:#424123;
+    font-size: 38px;
+}
+p{
+    max-width:400px;
+    margin: auto;
+}
+
+.main-img{
+    margin-bottom: 20px;
+}
+footer{
+    margin:auto;
+    background-color:#E6DED3 ;
+    padding:30px 15px 15px 15px;
+    width: 600px;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: 'Harmony';
+    color:#424123;
+}
+h2{
+    font-size: 28px;
+}
+form{
+    display: flex;
+    width:400px;
+    height: 200px;
+    margin:auto;
+    flex-direction: column;
+    text-align: left;
+    justify-content: space-between;
+    color:#272716;
+    font-size: 15px;
+    padding-top: 25px;
+}
+.label{
+    display: flex;
+    justify-content: space-between;
+}
+button{
+    width: 200px;
+    height: 40px;
+    margin: 0 auto;
+    color:#9e5d27;
+    font-size: 16px;
+    border:none;
+    border-radius:25px ;
+    background-color: #FF9640;
+    transition: 2s background-color;
+    transition: 1s color;
+}
+button:hover{
+    background-color:#FF7400;
+    color:#FFB273;
+}
+input{border:none;
+    background:#dbcbb6;
+}
+input:valid{border:none;
+    background:#dbcbb6;
+}
+input:invalid{border:none;
+    background:#dbcbb6;
+}
+.result{
+    margin:0px auto 0px;
+    padding: 30px 0px 0px;
+    width: 400px;
+    text-align: center;
+}
+.result *{
+    padding: 0;
+    margin: 0;
+}
+.novision{
+    display: none;
+}
+.vision{
+    display: block;
+}
+ul{
+    list-style: none;
+}
+.result li{ 
+    padding-bottom: 10px;
+    font-size: 17px;
+}
+.result span{
+    padding-bottom: 15px;
+    display: inline-block;
+    font-weight: 700;
+}
+.result img{
+    height:300px;
+    width: auto;
+    display: block;
+    margin: auto;   
+}
+.result figcaption{
+    margin-bottom: 20px;
+}
